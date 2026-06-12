@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Ruby",
+    "zodiac": ["Aries", "Leo"],
+    "birthMonth": ["July"],
+    "purpose": ["Love", "Leadership"],
+    "price": 5000,
+    "description": "Known for passion and confidence."
+  },
+  {
+    "name": "Emerald",
+    "zodiac": ["Gemini", "Virgo"],
+    "birthMonth": ["May"],
+    "purpose": ["Career", "Education"],
+    "price": 4000,
+    "description": "Improves communication and wisdom."
+  },
+  {
+    "name": "Sapphire",
+    "zodiac": ["Libra", "Capricorn"],
+    "birthMonth": ["September"],
+    "purpose": ["Career", "Wealth"],
+    "price": 7000,
+    "description": "Associated with success and prosperity."
+  },
+  {
+    "name": "Amethyst",
+    "zodiac": ["Pisces", "Aquarius"],
+    "birthMonth": ["February"],
+    "purpose": ["Health", "Peace"],
+    "price": 3000,
+    "description": "Promotes calmness and mental clarity."
+  }
+]
